@@ -1,2 +1,3 @@
 Spanish Commit
 French Commit
+Japanese commit
